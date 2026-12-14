@@ -1,0 +1,43 @@
+[font]
+normal = { family = "Hack Nerd Font" }
+size = 12.0
+
+[mouse]
+hide_when_typing = true
+
+[keyboard]
+bindings = [
+    { key = "=", mods = "Control", action = "ResetFontSize" },
+]
+
+[colors.bright]
+black = '#686a66'
+blue = '#85afd8'
+cyan = '#44e8e8'
+green = '#9ce844'
+magenta = '#bb91b7'
+red = '#f23636'
+white = '#f1f1f0'
+yellow = '#fded62'
+
+[colors.cursor]
+cursor = '#ffffff'
+text = '#000000'
+
+[colors.normal]
+black = '#000000'
+blue = '#4478b3'
+cyan = '#74d3de'
+green = '#61aa04'
+magenta = '#88638e'
+red = '#d60000'
+white = '#dbdfd8'
+yellow = '#cfb000'
+
+[colors.primary]
+background = '#000000'
+foreground = '#ffffff'
+
+[colors.selection]
+background = '#c2ddff'
+text = '#000000'

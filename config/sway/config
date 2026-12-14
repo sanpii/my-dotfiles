@@ -18,7 +18,7 @@ set $left c
 set $down t
 set $up s
 set $right r
-set $term wezterm
+set $term alacritty
 
 bindsym $mod+p exec rofi -no-levenshtein-sort -show run
 # bindsym $mod+Tab exec ~/projects/rust/wp-swap/target/release/wp-swap
