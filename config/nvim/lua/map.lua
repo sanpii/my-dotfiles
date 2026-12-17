@@ -24,5 +24,3 @@ map('n', 'É', '$', {noremap = true})
 map('n', 'é', 'w', {noremap = true})
 map('n', '$', '<nop>', {noremap = true})
 map('n', '^', '<nop>', {noremap = true})
-
-map('n', '<C-l>', ':nohl<CR>:diffupdate<CR>:syntax sync fromstart<CR><C-l>', {noremap = true, silent = true})
