@@ -12,7 +12,7 @@ local plugins = {
     { name = 'loupe', src = 'https://github.com/wincent/loupe', version = v('1.2') },
     { name = 'marks', src = 'https://github.com/chentoast/marks.nvim' },
     { name = 'matchtag', src = 'https://github.com/gregsexton/MatchTag' },
-    { name = 'mini', src = 'https://github.com/echasnovski/mini.nvim', version = v('0.18') },
+    { name = 'mini', src = 'https://github.com/echasnovski/mini.nvim', version = v('0.19') },
     { name = 'numbertoggle', src = 'https://github.com/jeffkreeftmeijer/vim-numbertoggle', version=v('2.1') },
     { name = 'polyglot', src = 'https://github.com/sheerun/vim-polyglot' },
     { name = 'single-compile', src = 'https://github.com/xuhdev/SingleCompile', version = v('2.12') },
