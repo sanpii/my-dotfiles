@@ -1,3 +1,5 @@
+require('mini.statuscolumn').setup()
+
 require('mini.trailspace').setup()
 vim.api.nvim_create_autocmd({'BufWritePre'}, {
     callback = MiniTrailspace.trim,
