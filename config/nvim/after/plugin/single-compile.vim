@@ -1,1 +1,1 @@
-nmap <F9> :SCCompileRun<cr>
+nmap <leader>e :SCCompileRun<cr>
