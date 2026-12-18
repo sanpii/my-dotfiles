@@ -9,7 +9,7 @@ then
     fi
 fi
 
-for file in ~/.bashrc.d/*;
+for file in $(ls -U ~/.bashrc.d/_* ~/.bashrc.d/[!_]*)
 do
     source "$file"
 done
